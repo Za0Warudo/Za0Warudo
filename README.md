@@ -1,16 +1,28 @@
-## Hi there 👋
+<h1 align="center">Hi 👋, I'm Vinicius</h1>
+<h3 align="center">Computer Science student at IME-USP | C++, Java and data structures</h3>
 
-<!--
-**Za0Warudo/Za0Warudo** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<a href="https://www.ime.usp.br"><img align="right" src="./ime.png" alt="IME-USP symbol" width="130" /></a>
 
-Here are some ideas to get you started:
+- 🎓 I'm graduating from the **University of São Paulo** in December 2027
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 💻 I'm most at home in **C++** and **Java**
+
+- 🌳 I like **implementing data structures** from scratch, measuring how they behave in practice and finding real uses for them
+
+- 🤖 I also work on projects where I **develop code with AI**, using tools like Claude Code
+
+---
+
+<h3 align="center">What I've been building</h3>
+
+- 🌳 **[Tango trees](https://linux.ime.usp.br/~vinicius/mac0499/) (undergraduate thesis):** a concise, recursive description and C++ implementation of the tango tree, a self-adjusting binary search tree. [Code](https://github.com/Za0Warudo/TangoTree) · [Thesis (PDF, in Portuguese)](https://linux.ime.usp.br/~vinicius/mac0499/tcc.pdf)
+- 🐱 **[PetBox](https://github.com/AdoptJV/PetBox):** a full-stack web app that helps stray animals find a home, with secure login, real-time chat over WebSockets and social features. Built with React, Kotlin (Ktor) and SQLite
+- 📚 **Platform for adult learners:** a group project at university, a web platform that brings together free courses, job openings and study guidance for students in EJA, Brazil's adult education program
+- 👨‍🏫 **Teaching assistant, Algorithms and Data Structures I and II:** I supported two classes of more than 50 students each, running review sessions, reviewing code and answering questions about the concepts. I also graded assignments with feedback and helped design and improve the programs and problem sets used in both courses
+
+---
+
+<h3 align="center">Languages</h3>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=cpp,java,py,ts,js,kotlin" alt="C++, Java, Python, TypeScript, JavaScript, Kotlin" />
+</p>
