@@ -20,9 +20,12 @@
 
 ---
 
-<h3 align="center">Languages</h3>
+<h3 align="center">Languages and Tools</h3>
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=cpp,java,py,ts,js,kotlin" alt="C++, Java, Python, TypeScript, JavaScript, Kotlin" />
+  <img src="https://skillicons.dev/icons?i=cpp,java,py,ts,js,kotlin,latex" alt="C++, Java, Python, TypeScript, JavaScript, Kotlin, LaTeX" />
+</p>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=react,postgres,sqlite,godot,git,linux,vscode" alt="React, PostgreSQL, SQLite, Godot, Git, Linux, VS Code" />
 </p>
 
 ---
