@@ -1,8 +1,6 @@
 <h1 align="center">Hi 👋, I'm Vinicius</h1>
 <h3 align="center">Computer Science student at IME-USP | C++, Java and data structures</h3>
 
-<a href="https://www.ime.usp.br"><img align="right" src="./ime.png" alt="IME-USP symbol" width="130" /></a>
-
 - 🎓 I'm graduating from the **University of São Paulo** in December 2027
 
 - 💻 I'm most at home in **C++** and **Java**
@@ -25,4 +23,18 @@
 <h3 align="center">Languages</h3>
 <p align="center">
   <img src="https://skillicons.dev/icons?i=cpp,java,py,ts,js,kotlin" alt="C++, Java, Python, TypeScript, JavaScript, Kotlin" />
+</p>
+
+---
+
+<h3 align="center">Contact</h3>
+<p align="center">
+  💼 Professional: <a href="mailto:viniciusgomespaz24@gmail.com">viniciusgomespaz24@gmail.com</a><br />
+  🎓 University: <a href="mailto:viniciusgomes24@usp.br">viniciusgomes24@usp.br</a>
+</p>
+
+---
+
+<p align="center">
+  <a href="https://www.ime.usp.br"><img src="./ime-usp.svg" alt="IME-USP, University of São Paulo" width="500" /></a>
 </p>
